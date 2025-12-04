@@ -70,7 +70,7 @@
     { "script": "zerotrace-evidence", "version": "1.0.0" },
     { "script": "zerotrace-desktop", "version": "1.0.0" },
     { "script": "zerotrace-gangs", "version": "1.0.0" },
-    { "script": "zerotrace-weed", "version": "1.0.0" }
-    { "script": "zerotrace-radio", "version": "1.0.0" }
-
+    { "script": "zerotrace-weed", "version": "1.0.0" },
+    { "script": "zerotrace-rental", "version": "1.0.0" },
+    { "script": "zerotrace-workshops", "version": "1.0.0" }
 ]
